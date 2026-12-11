@@ -28,6 +28,8 @@ The parent portfolio build copies this directory into `dist/career-research/`. I
 
 Responsibilities are paraphrases of original employer postings. The selected research reference is Anthropic's Applied AI Engineer, Enterprise role. These are longer-term research examples, not a claim that Lucas meets professional requirements.
 
+Lucas confirmed that the portfolio should emphasize both application development and business/technology implementation. The two directions are presented equally; the selected posting is a research example rather than a claimed job match.
+
 Anthropic's original application page loaded on the research date. Palantir and JPMorganChase supplied indexed original content, but direct retrieval was limited. Their active hiring status was not confirmed. Original pages govern current requirements and availability; this site does not promise open vacancies or fixed deadlines.
 
 ## Review
