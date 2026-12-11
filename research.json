@@ -1,0 +1,51 @@
+{
+  "researchDate": "2026-12-11",
+  "purpose": "Public career-source research informing a student portfolio; no assessment of current eligibility.",
+  "selectedRoleReference": "anthropic-applied-ai",
+  "roles": [
+    {
+      "id": "palantir-fdse",
+      "employer": "Palantir Technologies",
+      "title": "Forward Deployed Software Engineer",
+      "location": "New York, NY; hybrid",
+      "source": "https://jobs.lever.co/palantir/dab396d4-2f14-4796-aac0-0d82883dccf0",
+      "responsibilities": ["Design solution architecture with engineers.", "Build applications for customer needs.", "Work with technical teams and executives through deployment."],
+      "learnableSkill": "Python or TypeScript/JavaScript for data and web applications.",
+      "experienceContext": "1+ years of relevant post-college work requested.",
+      "sourceLimit": "Original posting content found in web search; direct retrieval failed. Active hiring and deadlines unconfirmed."
+    },
+    {
+      "id": "anthropic-applied-ai",
+      "employer": "Anthropic",
+      "title": "Applied AI Engineer, Enterprise",
+      "location": "San Francisco, CA or New York City, NY",
+      "source": "https://job-boards.greenhouse.io/anthropic/jobs/5057647008",
+      "responsibilities": ["Translate business needs into Claude API solutions.", "Build pilots, prototypes and evaluation suites.", "Lead technical workshops and code reviews."],
+      "learnableSkill": "Evaluate AI answers against expected results, alongside Python or TypeScript.",
+      "experienceContext": "4+ years in technical roles requested.",
+      "sourceLimit": "Original application page loaded on the research date and stated rolling review with no deadline. Availability can change."
+    },
+    {
+      "id": "jpmc-ai-transformation",
+      "employer": "JPMorganChase",
+      "title": "Forward-Deployed AI Transformation Lead, Vice President",
+      "location": "New York, NY explicit; additional location not fully rendered in accessible original content.",
+      "source": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210782336",
+      "responsibilities": ["Map workflows and manual effort.", "Design AI-supported workflows and assess feasibility.", "Build investment cases with costs and success measures."],
+      "learnableSkill": "Process mapping, measurable acceptance criteria and spreadsheet analysis.",
+      "experienceContext": "6+ years in transformation or change work requested.",
+      "sourceLimit": "Original indexed content supplied role details; direct page had no readable body. Active hiring and deadlines unconfirmed."
+    }
+  ],
+  "directions": [
+    {"name": "Web and AI application engineering", "connection": "Customer-specific software, AI integration and evaluation toward forward deployed work."},
+    {"name": "Business and technology implementation", "connection": "Workflow design, investment value, organizational change and measurable outcomes."}
+  ],
+  "portfolioAudience": "A reviewer seeking evidence from an early-career builder.",
+  "nearTermPractice": [
+    {"need": "Find a working project.", "check": "Open a case study from the homepage and follow its playable or demo link."},
+    {"need": "Understand the contribution.", "check": "Find an explicit account of Lucas's decisions, AI assistance and project limits."},
+    {"need": "Inspect the evidence.", "check": "Follow repository and recorded check links supporting the described behavior."}
+  ],
+  "privacy": "The full personal comparison and reflection belong in private Canvas work."
+}
